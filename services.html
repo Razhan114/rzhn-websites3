@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Diensten - RZHN Websites</title></head>
+<body>
+<header class="header">
+  <div class="logo">RZHN<span>Websites</span></div>
+  <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">Over Ons</a>
+    <a href="services.html">Diensten</a>
+    <a href="order.html">Bestellen</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="hamburger" aria-label="Menu">☰</button>
+</header>
+<section class="page">
+  <h1 class="title">Onze Diensten</h1>
+  <div class="pricing">
+    <div class="price-card"><h2>Basic</h2><p class="price">€74,99</p></div>
+    <div class="price-card"><h2>Standard</h2><p class="price">€149,99</p></div>
+    <div class="price-card"><h2>Premium</h2><p class="price">€249,99</p></div>
+  </div>
+</section>
+<footer>
+  <p>&copy; 2025 RZHN Websites. Alle rechten voorbehouden.</p>
+</footer>
+<script>
+const btn=document.querySelector('.hamburger');const nav=document.getElementById('nav');btn.addEventListener('click',()=>{nav.classList.toggle('open');});
+</script>
+</body>
+</html>
